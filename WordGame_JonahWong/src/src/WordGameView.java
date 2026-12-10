@@ -69,14 +69,14 @@ public class WordGameView extends JFrame
 	}
 	
 	//populate letter boxes with color and letters
-	private int index = 0;
+	private int row = 0;
 	public void updateUI()
 	{
 		for(int i = 0; i < 5; i++)
 		{
-			letters[index].setBackground(model.getColor(i));
-			letters[index].setText(model.getChar(i));
-			index++;
+			letters[row].setBackground(model.getColor(i));
+			letters[row].setText(model.getChar(i));
+			row++;
 		}
 	}
 	
