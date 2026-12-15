@@ -14,7 +14,7 @@ import java.awt.event.ActionListener;
 import javax.swing.JTextField;
 
 /**
- * Purpose: 
+ * Purpose: listens for text box input and runs model.guess(enter guess here!)
  */
 //TextBoxListener is-a ActionListener
 public class TextBoxListener implements ActionListener
@@ -43,8 +43,7 @@ public class TextBoxListener implements ActionListener
 		{
 			view.updateUI();
 		}
-		//System.out.println("ENTERED: " + guessInput);
-		//System.out.println(model.getTries() + " tries left");
+		//clear text field after enter
+		textBox.setText("");
 	}
-	
 }

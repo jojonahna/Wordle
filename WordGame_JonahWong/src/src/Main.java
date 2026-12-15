@@ -6,25 +6,31 @@
 */
 package src;
 
+
 /**
- * Purpose: run game
+ * Purpose: run game here
  */
 public class Main
 {
 	public static void main(String[] args) throws NoValidWordsInFileException
 	{
-		//testing
+//		//testing
+//		WordGameModel model = new WordGameModel();
+//		new WordGameView(model);
+//		model.guess("aptly");
+//		model.guess("unbox");
+//		model.guess("unbox");
+//		model.guess("unbox");
+//		model.guess("unbox");
+//		model.guess("unbox");
+//		
+//		//out of guesses
+//		model.guess("achoo");
+		
 		WordGameModel model = new WordGameModel();
-		new WordGameView(model);
-		model.guess("aptly");
-		model.guess("unbox");
-		model.guess("unbox");
-		model.guess("unbox");
-		model.guess("unbox");
-		model.guess("unbox");
-		
-		//out of guesses
-		model.guess("achoo");
-		
+		if(model.isInit())
+		{
+			new WordGameView(model);
+		}
 	}
 }
